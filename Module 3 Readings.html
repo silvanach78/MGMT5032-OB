@@ -68,6 +68,28 @@ li { margin-bottom:7px; }
 @media (min-width: 1300px) { .grid2 { grid-template-columns:1fr 1fr; } }
 .note { background:var(--note-bg); border-left:4px solid var(--note-line); padding:12px 14px; border-radius:8px; font-size:.95rem; margin-bottom:12px; }
 .insights { background:var(--accent-soft); border-right:4px solid var(--accent); padding:12px 14px; border-radius:8px; margin-bottom:15px; }
+/* Standard table formatting */
+table {
+  width:100%; max-width:100%; table-layout:fixed;
+  border-collapse:collapse; margin:0 0 16px;
+}
+caption {
+  text-align:left; font-weight:600; color:var(--muted);
+  padding:5px 0 8px;
+}
+th, td {
+  border:1px solid var(--line);
+  text-align:left; vertical-align:top;
+  padding:10px 12px;
+  overflow-wrap:anywhere; white-space:normal;
+}
+thead th { background:var(--accent); color:#fff; }
+tbody tr:nth-child(even) { background:var(--bg); }
+
+@media (max-width:700px) {
+  th, td { padding:7px 5px; font-size:.8rem; }
+}
+
 .source-entry { margin-bottom:6px; padding-bottom:2px; font-size:.8rem; border-bottom:1px dashed var(--line); }
 .source-entry:last-child { border-bottom:0; padding-bottom:0; }
 sup { font-size:0.72em; color:#0f6c7b; vertical-align:super; line-height:0; }
@@ -104,8 +126,6 @@ main .chart-small > svg, main video, main canvas { max-width:100%; height:auto; 
 main figure > svg, main .chart > svg, main .chart-wide > svg, main .chart-small > svg { display:block; }
 main iframe { max-width:100%; }
 main .table-scroll { width:100%; min-width:0; max-width:100%; overflow:visible; }
-main table, main .table-scroll table { width:100%; min-width:0; max-width:100%; table-layout:fixed; }
-main th, main td { min-width:0; overflow-wrap:anywhere; white-space:normal; }
 main .formula > *, main .smart-list > div > * { min-width:0; max-width:100%; overflow-wrap:anywhere; }
 main .model-flow { grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); }
 main pre { max-width:100%; white-space:pre-wrap; overflow-wrap:anywhere; }
@@ -129,8 +149,6 @@ main pre { max-width:100%; white-space:pre-wrap; overflow-wrap:anywhere; }
 }
 @media(max-width:700px) {
  main .model-flow, main .concept-grid, main .concept-grid.three, main .process-cards { grid-template-columns:minmax(0,1fr); }
- main table, main .table-scroll table { min-width:0; }
- main th, main td { padding:7px 5px; }
  .layout { gap:10px; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
@@ -258,7 +276,10 @@ main pre { max-width:100%; white-space:pre-wrap; overflow-wrap:anywhere; }
 </section>
 <section class="module level-2" id="intro">
 <h2>Introduction to Motivation</h2>
-<p>This module also uses motivation as a diagnostic tool. Some causes of motivation are located in the person, such as <strong>personality</strong>, <strong>attitudes</strong>, <strong>values</strong>, and <strong>needs</strong>. Others are located in the situation, such as the <strong>work environment</strong>, available <strong>motivators</strong>, <strong>job design</strong>, <strong>leadership</strong>, <strong>job characteristics</strong>, and the broader <strong>organizational climate</strong>. Managers therefore need to look beyond effort alone and ask whether the conditions surrounding employees support or undermine motivation.</p>
+<p>Motivational theories provide managers with a diagnostic framework for understanding workplace behavior. Rather than assuming that poor performance, disengagement, or withdrawal reflects a lack of motivation, managers must first identify the underlying causes of these behaviors.</p>
+
+<p>As shown in the Diagnostic Framework for Motivation and Work Design (Figure 3-1), some factors reside within the <strong>person</strong>, such as personality, attitudes, values, and needs. Others reside within the <strong>situation</strong>, such as job design, leadership, reward systems, interpersonal relationships, and organizational climate. These factors interact to shape employees' perceptions, motivation, and behavior. Throughout this module, consider how each motivational theory provides a different lens through which managers can diagnose workplace problems and identify appropriate interventions.</p>
+
 <div class="chart-wide">
 <figure>
 <svg aria-labelledby="m4FrameworkTitle m4FrameworkDesc" height="490" role="img" style="width:100%; height:auto; display:block;" viewbox="0 0 1200 490" xmlns="http://www.w3.org/2000/svg">
@@ -403,7 +424,7 @@ level</strong>. It is the force that energizes, directs, and sustains behavior, 
   </text>
 
 </svg>
-<figcaption>3.2 Key Components of Motivation</figcaption>
+<figcaption>3-2 Key Components of Motivation</figcaption>
 </figure>
 </div>
 
@@ -473,7 +494,7 @@ For managers, the key challenge is not simply to increase effort, but to underst
 <svg aria-labelledby="titleNeeds descNeeds" role="img" style="width:100%; height:auto;" viewbox="0 0 1200 420" xmlns="http://www.w3.org/2000/svg"> <title id="titleNeeds">Summary of need and content theories of motivation</title> <desc id="descNeeds">Four side-by-side panels compare Maslow’s Hierarchy of Needs, Alderfer’s ERG Theory, Herzberg’s Two Factor Theory, and Acquired Needs Theory. The first panel shows Maslow’s five levels: self-actualization, esteem, social, safety, and physiological, with a dashed divider separating the upper three from the lower two. The second panel shows Alderfer’s three categories: growth, relatedness, and existence, with a dashed divider separating existence from the upper two. The third panel shows Herzberg’s motivating factors above a dashed divider and hygiene factors below it. The fourth panel shows McClelland’s acquired needs: achievement, power, and affiliation.</desc> <defs> <style> .panel-bg { fill: #e9e9e9; stroke: #7f7f7f; stroke-width: 2; } .box-bg { fill: #f7f7f7; stroke: #b9b9b9; stroke-width: 1.5; } .box-title { font: 700 19px "Segoe UI", Arial, sans-serif; fill: #111; } .label { font: 400 18px "Segoe UI", Arial, sans-serif; fill: #111; } .dash { stroke: #8a8a8a; stroke-width: 2; stroke-dasharray: 8 6; } </style> </defs> <rect fill="white" height="420" width="1200"></rect>
 <!-- Panel 1: Maslow --> <rect class="panel-bg" height="390" rx="20" ry="20" width="290" x="16" y="16"></rect> <text class="box-title" text-anchor="middle" x="161" y="48">Maslow’s Hierarchy of</text> <text class="box-title" text-anchor="middle" x="161" y="74">Needs (1943)</text> <rect class="box-bg" height="52" rx="10" ry="10" width="260" x="30" y="88"></rect> <text class="label" text-anchor="middle" x="160" y="120">Self-actualization</text> <rect class="box-bg" height="52" rx="10" ry="10" width="260" x="30" y="148"></rect> <text class="label" text-anchor="middle" x="160" y="180">Esteem</text> <rect class="box-bg" height="52" rx="10" ry="10" width="260" x="30" y="208"></rect> <text class="label" text-anchor="middle" x="160" y="240">Social</text> <line class="dash" x1="16" x2="306" y1="270" y2="270"></line> <rect class="box-bg" height="52" rx="10" ry="10" width="260" x="30" y="286"></rect> <text class="label" text-anchor="middle" x="160" y="318">Safety</text> <rect class="box-bg" height="52" rx="10" ry="10" width="260" x="30" y="346"></rect> <text class="label" text-anchor="middle" x="160" y="378">Physiological</text>
 <!-- Panel 2: ERG --> <rect class="panel-bg" height="390" rx="20" ry="20" width="290" x="320" y="16"></rect> <text class="box-title" text-anchor="middle" x="465" y="48">Alderfer’s ERG Theory</text> <text class="box-title" text-anchor="middle" x="465" y="74">(1969)</text> <rect class="box-bg" height="108" rx="18" ry="18" width="260" x="334" y="88"></rect> <text class="label" text-anchor="middle" x="464" y="148">Growth</text> <rect class="box-bg" height="52" rx="10" ry="10" width="260" x="334" y="208"></rect> <text class="label" text-anchor="middle" x="464" y="240">Relatedness</text> <line class="dash" x1="320" x2="610" y1="270" y2="270"></line> <rect class="box-bg" height="108" rx="18" ry="18" width="260" x="334" y="286"></rect> <text class="label" text-anchor="middle" x="464" y="346">Existence</text> <!-- Panel 3: Herzberg --> <rect class="panel-bg" height="390" rx="20" ry="20" width="290" x="624" y="16"></rect> <text class="box-title" text-anchor="middle" x="769" y="48">Herzberg’s Two Factor</text> <text class="box-title" text-anchor="middle" x="769" y="74">Theory (1959)</text> <rect class="box-bg" height="170" rx="18" ry="18" width="260" x="638" y="88"></rect> <text class="label" text-anchor="middle" x="768" y="162">Motivating factors</text> <line class="dash" x1="624" x2="914" y1="270" y2="270"></line> <rect class="box-bg" height="108" rx="18" ry="18" width="260" x="638" y="286"></rect> <text class="label" text-anchor="middle" x="768" y="346">Hygiene factors</text>
-<!-- Panel 4: McClelland --> <rect class="panel-bg" height="255" rx="20" ry="20" width="256" x="928" y="16"></rect> <text class="box-title" text-anchor="middle" x="1056" y="48">Acquired Needs Theory</text> <text class="box-title" text-anchor="middle" x="1056" y="74">(McClelland, 1961)</text> <rect class="box-bg" height="52" rx="10" ry="10" width="228" x="942" y="88"></rect> <text class="label" text-anchor="middle" x="1056" y="120">Achievement (nAff)</text> <rect class="box-bg" height="52" rx="10" ry="10" width="228" x="942" y="148"></rect> <text class="label" text-anchor="middle" x="1056" y="180">Power (nPow)</text> <rect class="box-bg" height="52" rx="10" ry="10" width="228" x="942" y="208"></rect> <text class="label" text-anchor="middle" x="1056" y="240">Affiliation (nAff)</text> </svg><figcaption>3.3 Summary of Key Content Theories of Motivation</figcaption>
+<!-- Panel 4: McClelland --> <rect class="panel-bg" height="255" rx="20" ry="20" width="256" x="928" y="16"></rect> <text class="box-title" text-anchor="middle" x="1056" y="48">Acquired Needs Theory</text> <text class="box-title" text-anchor="middle" x="1056" y="74">(McClelland, 1961)</text> <rect class="box-bg" height="52" rx="10" ry="10" width="228" x="942" y="88"></rect> <text class="label" text-anchor="middle" x="1056" y="120">Achievement (nAff)</text> <rect class="box-bg" height="52" rx="10" ry="10" width="228" x="942" y="148"></rect> <text class="label" text-anchor="middle" x="1056" y="180">Power (nPow)</text> <rect class="box-bg" height="52" rx="10" ry="10" width="228" x="942" y="208"></rect> <text class="label" text-anchor="middle" x="1056" y="240">Affiliation (nAff)</text> </svg><figcaption>3-3 Summary of Key Content Theories of Motivation</figcaption>
 </figure>
 </div>
 
@@ -540,7 +561,7 @@ For managers, the key challenge is not simply to increase effort, but to underst
 <text class="body" text-anchor="middle" x="1047" y="128">Based on Thorndike's Law of Effect,</text>
 <text class="body" text-anchor="middle" x="1047" y="146">and Skinner's operant conditioning. </text>
 <rect class="box" height="80" rx="10" ry="10" width="242" x="926" y="200"></rect> <text class="body" text-anchor="middle" x="1047" y="226">To strengthen behavior:</text> <text class="bodyBold" text-anchor="middle" x="1047" y="250">Positive and negative</text> <text class="bodyBold" text-anchor="middle" x="1047" y="268">reinforcement.</text> <rect class="box" height="80" rx="10" ry="10" width="242" x="926" y="306"></rect> <text class="body" text-anchor="middle" x="1047" y="332">To weaken behavior:</text> <text class="bodyBold" text-anchor="middle" x="1047" y="356">Punishment and</text> <text class="bodyBold" text-anchor="middle" x="1047" y="374">extinction.</text> </svg>
-<figcaption>3.4 Summary of Key Process Theories of Motivation</figcaption>
+<figcaption>3-4 Summary of Key Process Theories of Motivation</figcaption>
 </figure>
 </div>
 <section class="subsection level-2" id="equity">
@@ -562,6 +583,27 @@ For managers, the key challenge is not simply to increase effort, but to underst
 <h3>Reinforcement Theory</h3>
 <p>Reinforcement theory takes a behavioral rather than cognitive approach. It argues that behavior is a function of its consequences. Behaviors followed by favorable outcomes are more likely to be repeated, while behaviors followed by unfavorable outcomes become less likely. This idea builds on Thorndike’s law of effect and the later work of Skinner on operant conditioning.<span aria-label="Source 24" class="cite-ref" tabindex="0"><sup>24</sup><span class="cite-tooltip" role="tooltip">Thorndike, E. (1927). The law of effect. <em>The American Journal of Psychology, 39</em>(1/4), 212–222.; Skinner, B. F. (1953). <em>Science and human behavior</em>. Free Press.; Skinner, B. F. (1958). Reinforcement today. <em>American Psychologist, 13</em>(3), 94–99.</span></span></p>
 <p>In organizations, the theory highlights an important managerial reality: employees learn quickly from what is rewarded, ignored, or punished. Desired behaviors that go unrecognized may fade, while undesirable behaviors that accidentally produce positive consequences may become more frequent. This is why reinforcement theory is especially useful in performance management and reward system design. Managers do not need to rely only on formal incentives; everyday responses such as praise, recognition, attention, or silence also shape future behavior.<span aria-label="Source 25" class="cite-ref" tabindex="0"><sup>25</sup><span class="cite-tooltip" role="tooltip">Stajkovic, A. D., &amp; Luthans, F. (1997). A meta-analysis of the effects of organizational behavior modification on task performance, 1975–1995. <em>Academy of Management Journal, 40</em>(5), 1122–1149.</span></span></p>
+
+<h4>Reinforcement Schedules</h4>
+<p>A <strong>reinforcement schedule</strong> determines when and how frequently a behavior is reinforced, influencing how quickly it is learned and how long it persists. Under <strong>continuous reinforcement</strong>, a desired behavior is reinforced every time it occurs. Although effective for establishing new behaviors, it can be impractical to sustain and may lead to rapid extinction when reinforcement is discontinued. Under <strong>partial (or intermittent) reinforcement</strong>, behaviors are reinforced only some of the time, generally making them more resistant to extinction. Four common schedules are:</p>
+
+<table>
+<caption>Table 1: Partial reinforcement schedules</caption>
+<thead>
+<tr><th scope="col">Schedule</th><th scope="col">Description</th><th scope="col">Workplace example</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Fixed Ratio (FR)</th><td>Reinforcement after a predetermined number of responses.</td><td>A bonus for every tenth qualifying sale.</td></tr>
+<tr><th scope="row">Fixed Interval (FI)</th><td>Reinforcement for the first qualifying response after a fixed period of time.</td><td>Recognition for the first qualifying customer-service report submitted after each weekly interval.</td></tr>
+<tr><th scope="row">Variable Interval (VI)</th><td>Reinforcement for the first qualifying response after varying periods of time.</td><td>Recognition when an employee is observed following safety procedures during inspections scheduled at unpredictable intervals.</td></tr>
+<tr><th scope="row">Variable Ratio (VR)</th><td>Reinforcement after a varying number of responses.</td><td>A reward after an unpredictable number of qualifying sales.</td></tr>
+</tbody>
+</table>
+
+<p>Continuous reinforcement can be particularly effective when establishing a new behavior, whereas intermittent reinforcement, especially variable ratio schedules, can promote persistent behavior.<span aria-label="Source 26" class="cite-ref" tabindex="0"><sup>26</sup><span class="cite-tooltip" role="tooltip">Beatty, R. W., &amp; Schneier, C. E. (1975). A case for positive reinforcement. <em>Business Horizons, 18</em>, 57–66.; Cherrington, D. J., &amp; Cherrington, J. O. (1974). Participation, performance, and appraisal. <em>Business Horizons, 17</em>, 35–44.; Saari, L. M., &amp; Latham, G. P. (1982). Employee reactions to continuous and variable ratio reinforcement schedules involving a monetary incentive. <em>Journal of Applied Psychology, 67</em>, 506–508.; Yukl, G. A., &amp; Latham, G. P. (1975). Consequences of reinforcement schedules and incentive magnitudes for employee performance: Problems encountered in an industrial setting. <em>Journal of Applied Psychology, 60</em>, 294–298.</span></span></p>
+
+<div class="note"><strong>Managerial implication.</strong> Managers should select reinforcement schedules based on whether their objective is to establish a new behavior or sustain an existing one.</div>
+</section>
 <section class="subsection level-3" id="skinners-box"><h4>Theory Spotlight: Skinner’s Box to Social Media</h4><div class="chart-wide">
 <figure>
 <svg aria-labelledby="titleSkinnerSocial descSkinnerSocial" role="img" style="width:100%; height:auto; display:block;" viewbox="0 0 1100 900" xmlns="http://www.w3.org/2000/svg">
@@ -1176,7 +1218,7 @@ For managers, the key challenge is not simply to increase effort, but to underst
 </svg>
 </figure>
 </div>
-</section></section>
+</section>
 <section class="subsection level-2" id="process-strategies"><h3>Process-Focused Motivational Strategies</h3>
 <p>These theories together suggest that employees are most motivated when they believe the workplace is fair, when they understand how effort leads to outcomes, and when desirable behaviors are reinforced consistently. From an equity perspective, organizations should monitor pay structures, workloads, promotions, and recognition systems so that employees can reasonably perceive them as fair. Transparency matters because employees often fill informational gaps with assumptions, and those assumptions are not always favorable.<span aria-label="Source 26" class="cite-ref" tabindex="0"><sup>26</sup><span class="cite-tooltip" role="tooltip">Adams, J. S. (1965). Inequity in social exchange. In L. Berkowitz (Ed.), <em>Advances in Experimental Social Psychology</em> (Vol. 2, pp. 267–299). Academic Press.; Carrell, M. R., &amp; Dittrich, J. E. (1978). Equity theory: The recent literature, methodological considerations, and new directions. <em>Academy of Management Review, 3</em>, 202–210.</span></span></p>
 <p>From an organizational justice perspective, managers should go beyond fair outcomes and ensure that procedures are consistent, employees have voice where appropriate, and decisions are explained respectfully. Employees are more likely to accept even unfavorable outcomes when they believe the process was fair and when they feel treated with dignity. This is especially relevant in performance evaluations, reward decisions, restructuring, and disciplinary situations.<span aria-label="Source 27" class="cite-ref" tabindex="0"><sup>27</sup><span class="cite-tooltip" role="tooltip">Brockner, J., Fishman, A. Y., Reb, J., Goldman, B., Spiegel, S., &amp; Garden, C. (2007). Procedural fairness, outcome favorability, and judgments of an authority’s responsibility. <em>Journal of Applied Psychology, 92</em>, 1657–1671.; Cropanzano, R., Bowen, D. E., &amp; Gilliland, S. W. (2007). The management of organizational justice. <em>Academy of Management Perspectives, 21</em>, 34–48.</span></span></p>
